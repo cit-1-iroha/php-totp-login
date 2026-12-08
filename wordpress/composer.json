@@ -1,0 +1,10 @@
+{
+    "name": "cit/wp-totp-login",
+    "description": "TOTP two-factor login (Google Authenticator compatible) plugin for WordPress 7. For experiments and testing only.",
+    "type": "wordpress-plugin",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.1",
+        "chillerlan/php-qrcode": "^5.0"
+    }
+}
